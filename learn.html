@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn - Effects of Social Media</title>
+    <style>
+        /* UNIFORM CSS START */
+        :root { --primary: #2563eb; --dark: #1f2937; --accent: #f59e0b; }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; line-height: 1.6; color: var(--dark); display: flex; flex-direction: column; min-height: 100vh; }
+        header { background: white; box-shadow: 0 2px 5px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+        nav { max-width: 1200px; margin: 0 auto; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--primary); text-decoration: none; }
+        .nav-links { list-style: none; display: flex; gap: 20px; }
+        .nav-links a { text-decoration: none; color: var(--dark); font-weight: 500; transition: 0.3s; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        main { flex: 1; }
+        .container { max-width: 800px; margin: 3rem auto; padding: 0 2rem; }
+        .learn-item { background: white; margin-bottom: 1.5rem; padding: 1.5rem; border-radius: 8px; border-left: 5px solid var(--accent); box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+        .learn-item h3 { margin-top: 0; color: var(--dark); }
+        footer { background: var(--dark); color: white; text-align: center; padding: 2rem; margin-top: auto; }
+        footer p { margin: 0; opacity: 0.8; font-size: 0.9rem; }
+        @media (max-width: 768px) { .nav-links { display: none; } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="Home.html" class="logo">Social Media Effects</a>
+            <ul class="nav-links">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="About us.html">About Us</a></li>
+                <li><a href="Effects of social media.html">Effects</a></li>
+                <li><a href="Learn.html" class="active">Learn</a></li>
+                <li><a href="Contact us.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1 style="text-align: center; margin-bottom: 3rem;">What We Learn from the Effects of Social Media</h1>
+
+            <div class="learn-item">
+                <h3>1. Balance Is Important</h3>
+                <p>Social media is a powerful tool, but we learn that too much usage can affect our time, sleep, and productivity. Balance is key.</p>
+            </div>
+
+            <div class="learn-item">
+                <h3>2. Digital Responsibility</h3>
+                <p>What we post online matters. We must think before sharing, avoid spreading false information, and treat others with respect.</p>
+            </div>
+
+            <div class="learn-item">
+                <h3>3. Mental Health Awareness</h3>
+                <p>Comparing ourselves to others online can lower self-esteem. Taking breaks and focusing on real-life relationships helps protect mental health.</p>
+            </div>
+
+            <div class="learn-item">
+                <h3>4. Critical Thinking</h3>
+                <p>Not everything online is true. We learn to verify information and check reliable sources before believing or sharing content.</p>
+            </div>
+
+            <div class="learn-item">
+                <h3>5. Positive Use of Technology</h3>
+                <p>Social media can be used for education, business, creativity, and spreading awareness when used responsibly.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Effects of Social Media | All Rights Reserved</p>
+        <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    </footer>
+
+</body>
+</html>

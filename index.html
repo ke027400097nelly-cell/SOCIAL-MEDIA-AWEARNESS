@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Effects of Social Media</title>
+    <style>
+        /* UNIFORM CSS START */
+        :root { --primary: #2563eb; --dark: #1f2937; --light: #f3f4f6; }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; line-height: 1.6; color: var(--dark); display: flex; flex-direction: column; min-height: 100vh; }
+        
+        /* Header & Nav */
+        header { background: white; box-shadow: 0 2px 5px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+        nav { max-width: 1200px; margin: 0 auto; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--primary); text-decoration: none; }
+        .nav-links { list-style: none; display: flex; gap: 20px; }
+        .nav-links a { text-decoration: none; color: var(--dark); font-weight: 500; transition: 0.3s; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        
+        /* Main Content Wrapper */
+        main { flex: 1; }
+        
+        /* Hero Section (Home Only) */
+        .hero { background: linear-gradient(135deg, #eff6ff 0%, #ffffff 100%); padding: 5rem 2rem; text-align: center; }
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; color: var(--dark); }
+        .hero p { font-size: 1.25rem; color: #6b7280; max-width: 700px; margin: 0 auto 2rem auto; }
+        .cta-btn { background: var(--primary); color: white; padding: 1rem 2rem; border-radius: 50px; text-decoration: none; font-weight: bold; display: inline-block; transition: transform 0.2s; }
+        .cta-btn:hover { transform: translateY(-2px); background: #1d4ed8; }
+
+        /* Content Sections */
+        .container { max-width: 1000px; margin: 3rem auto; padding: 0 2rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem; }
+        .card { background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); border: 1px solid #e5e7eb; }
+        .card h3 { color: var(--primary); margin-top: 0; }
+        
+        /* Footer */
+        footer { background: var(--dark); color: white; text-align: center; padding: 2rem; margin-top: auto; }
+        footer p { margin: 0; opacity: 0.8; font-size: 0.9rem; }
+        
+        /* Mobile Responsive */
+        @media (max-width: 768px) {
+            .nav-links { display: none; } /* Simplified for single file demo */
+            .hero h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Uniform Header -->
+    <header>
+        <nav>
+            <a href="index.html" class="logo">Social Media Effects</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">index</a></li>
+                <li><a href="About us.html">About Us</a></li>
+                <li><a href="Effects of social media.html">Effects</a></li>
+                <li><a href="Learn.html">Learn</a></li>
+                <li><a href="Contact us.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero / Landing Page -->
+        <section class="hero">
+            <h1>Effects of Social Media</h1>
+            <p>Social media has changed how people communicate, learn, and share ideas. This website explains both the positive and negative effects of social media in our daily lives.</p>
+            <a href="Learn.html" class="cta-btn">Learn More</a>
+        </section>
+
+        <!-- Content from Home.html -->
+        <div class="container">
+            <div class="grid">
+                <div class="card">
+                    <h3>Positive Effects</h3>
+                    <p><strong>Global Connection:</strong> People can connect with friends and family around the world.</p>
+                    <p><strong>Education:</strong> Students can access learning resources and educational videos online.</p>
+                    <p><strong>Business Growth:</strong> Companies use social media to advertise and grow their businesses.</p>
+                </div>
+                <div class="card">
+                    <h3>Negative Effects</h3>
+                    <p><strong>Cyberbullying:</strong> Some users experience harassment or bullying online.</p>
+                    <p><strong>Addiction:</strong> Too much time on social media can affect productivity.</p>
+                    <p><strong>Mental Health:</strong> Comparing lifestyles online may affect self-esteem.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Uniform Footer -->
+    <footer>
+        <p>&copy; <span id="year"></span> Effects of Social Media | Educational Website</p>
+        <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    </footer>
+
+</body>
+</html>

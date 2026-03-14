@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Effects of Social Media</title>
+    <style>
+        /* UNIFORM CSS START */
+        :root { --primary: #2563eb; --dark: #1f2937; --light: #f3f4f6; }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; line-height: 1.6; color: var(--dark); display: flex; flex-direction: column; min-height: 100vh; }
+        header { background: white; box-shadow: 0 2px 5px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+        nav { max-width: 1200px; margin: 0 auto; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--primary); text-decoration: none; }
+        .nav-links { list-style: none; display: flex; gap: 20px; }
+        .nav-links a { text-decoration: none; color: var(--dark); font-weight: 500; transition: 0.3s; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        main { flex: 1; }
+        .container { max-width: 1000px; margin: 3rem auto; padding: 0 2rem; }
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+        .mission-box { background: #eff6ff; padding: 2rem; border-radius: 10px; border-left: 5px solid var(--primary); }
+        footer { background: var(--dark); color: white; text-align: center; padding: 2rem; margin-top: auto; }
+        footer p { margin: 0; opacity: 0.8; font-size: 0.9rem; }
+        @media (max-width: 768px) { .about-grid { grid-template-columns: 1fr; } .nav-links { display: none; } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="Home.html" class="logo">Social Media Effects</a>
+            <ul class="nav-links">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="About us.html" class="active">About Us</a></li>
+                <li><a href="Effects of social media.html">Effects</a></li>
+                <li><a href="Learn.html">Learn</a></li>
+                <li><a href="Contact us.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1 style="text-align: center; margin-bottom: 2rem;">About Us</h1>
+            
+            <div class="about-grid">
+                <div>
+                    <h2>Welcome</h2>
+                    <p>Welcome to our website! We are a passionate team dedicated to exploring the effects of social media in our modern society.</p>
+                    <br>
+                    <h2>Why This Project?</h2>
+                    <p>Social media plays a big role in our daily lives. From communication and education to entertainment and business, it influences how we think and interact. This project helps create awareness and understanding.</p>
+                </div>
+                
+                <div class="mission-box">
+                    <h2>Our Mission</h2>
+                    <p>Our mission is to educate people about both the positive and negative impacts of social media. We aim to promote responsible usage and encourage healthy online habits.</p>
+                    <br>
+                    <h2>Our Vision</h2>
+                    <p>We envision a community where people use social media wisely, safely, and positively to improve their lives and relationships.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Effects of Social Media | All Rights Reserved</p>
+        <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    </footer>
+
+</body>
+</html>

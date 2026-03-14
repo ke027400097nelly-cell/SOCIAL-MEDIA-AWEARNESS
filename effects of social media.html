@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Effects of Social Media</title>
+    <style>
+        /* UNIFORM CSS START */
+        :root { --primary: #2563eb; --dark: #1f2937; --light: #f3f4f6; --success: #10b981; --danger: #ef4444; }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; line-height: 1.6; color: var(--dark); display: flex; flex-direction: column; min-height: 100vh; }
+        header { background: white; box-shadow: 0 2px 5px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+        nav { max-width: 1200px; margin: 0 auto; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--primary); text-decoration: none; }
+        .nav-links { list-style: none; display: flex; gap: 20px; }
+        .nav-links a { text-decoration: none; color: var(--dark); font-weight: 500; transition: 0.3s; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        main { flex: 1; }
+        .container { max-width: 1000px; margin: 3rem auto; padding: 0 2rem; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+        .card { padding: 2rem; border-radius: 10px; border: 1px solid #e5e7eb; }
+        .card.positive { background: #f0fdf4; border-color: #bbf7d0; }
+        .card.negative { background: #fef2f2; border-color: #fecaca; }
+        .card h3 { margin-top: 0; }
+        .positive h3 { color: var(--success); }
+        .negative h3 { color: var(--danger); }
+        ul { padding-left: 20px; }
+        footer { background: var(--dark); color: white; text-align: center; padding: 2rem; margin-top: auto; }
+        footer p { margin: 0; opacity: 0.8; font-size: 0.9rem; }
+        @media (max-width: 768px) { .nav-links { display: none; } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="Home.html" class="logo">Social Media Effects</a>
+            <ul class="nav-links">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="About us.html">About Us</a></li>
+                <li><a href="Effects of social media.html" class="active">Effects</a></li>
+                <li><a href="Learn.html">Learn</a></li>
+                <li><a href="Contact us.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1 style="text-align: center;">Effects of Social Media in Day to Day Life</h1>
+            <p style="text-align: center; max-width: 700px; margin: 0 auto 3rem auto;">
+                Social media platforms like Facebook, Instagram, TikTok, and WhatsApp have changed how we communicate, learn, and live our daily lives. While they bring many benefits, they also come with challenges.
+            </p>
+
+            <div class="grid">
+                <div class="card positive">
+                    <h3>Positive Effects</h3>
+                    <ul>
+                        <li>Easy communication with friends and family</li>
+                        <li>Access to news and educational content</li>
+                        <li>Business promotion and online marketing</li>
+                        <li>Entertainment and creativity</li>
+                        <li>Spreading awareness about important issues</li>
+                    </ul>
+                </div>
+
+                <div class="card negative">
+                    <h3>Negative Effects</h3>
+                    <ul>
+                        <li>Addiction and time wasting</li>
+                        <li>Cyberbullying</li>
+                        <li>Sleep problems</li>
+                        <li>Mental health challenges</li>
+                        <li>Reduced face-to-face interaction</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="margin-top: 3rem; background: #f9fafb; padding: 2rem; border-radius: 10px; text-align: center;">
+                <h3>Conclusion</h3>
+                <p>Social media is a powerful tool. It can positively or negatively affect our day-to-day life depending on how we use it. The key is balance, responsibility, and self-control.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Effects of Social Media Project</p>
+        <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Effects of Social Media</title>
+    <style>
+        /* UNIFORM CSS START */
+        :root { --primary: #2563eb; --dark: #1f2937; --light: #f3f4f6; }
+        body { font-family: 'Segoe UI', sans-serif; margin: 0; line-height: 1.6; color: var(--dark); display: flex; flex-direction: column; min-height: 100vh; }
+        header { background: white; box-shadow: 0 2px 5px rgba(0,0,0,0.1); position: sticky; top: 0; z-index: 1000; }
+        nav { max-width: 1200px; margin: 0 auto; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 1.5rem; font-weight: bold; color: var(--primary); text-decoration: none; }
+        .nav-links { list-style: none; display: flex; gap: 20px; }
+        .nav-links a { text-decoration: none; color: var(--dark); font-weight: 500; transition: 0.3s; }
+        .nav-links a:hover, .nav-links a.active { color: var(--primary); }
+        main { flex: 1; }
+        
+        /* Contact Specific Styles */
+        .container { max-width: 1000px; margin: 3rem auto; padding: 0 2rem; }
+        .contact-wrapper { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; background: white; padding: 2rem; border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        .form-group { margin-bottom: 1.5rem; }
+        label { display: block; margin-bottom: 0.5rem; font-weight: 500; }
+        input, textarea { width: 100%; padding: 0.8rem; border: 1px solid #d1d5db; border-radius: 6px; font-family: inherit; }
+        button { background: var(--primary); color: white; border: none; padding: 1rem 2rem; border-radius: 6px; cursor: pointer; font-size: 1rem; width: 100%; }
+        button:hover { background: #1d4ed8; }
+        .info-box h3 { margin-top: 0; color: var(--primary); }
+        .info-item { margin-bottom: 1.5rem; }
+        
+        footer { background: var(--dark); color: white; text-align: center; padding: 2rem; margin-top: auto; }
+        footer p { margin: 0; opacity: 0.8; font-size: 0.9rem; }
+        @media (max-width: 768px) { .contact-wrapper { grid-template-columns: 1fr; } .nav-links { display: none; } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav>
+            <a href="Home.html" class="logo">Social Media Effects</a>
+            <ul class="nav-links">
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="About us.html">About Us</a></li>
+                <li><a href="Effects of social media.html">Effects</a></li>
+                <li><a href="Learn.html">Learn</a></li>
+                <li><a href="Contact us.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1 style="text-align: center; margin-bottom: 2rem;">Get In Touch</h1>
+            <p style="text-align: center; margin-bottom: 3rem;">Have questions, ideas, or suggestions about the effects of social media in day-to-day life? We welcome your feedback.</p>
+            
+            <div class="contact-wrapper">
+                <!-- Functional Form -->
+                <div>
+                    <form id="contactForm" onsubmit="handleForm(event)">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" required placeholder="Your Name">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" required placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" rows="5" required placeholder="Type your message here..."></textarea>
+                        </div>
+                        <button type="submit">Send Message</button>
+                        <p id="successMsg" style="color: green; margin-top: 1rem; display: none;">Thank you! Your message has been sent successfully.</p>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="info-box">
+                    <h3>Other Ways to Reach Us</h3>
+                    <div class="info-item">
+                        <strong>Email:</strong><br>
+                        info@effectsofsocialmedia.com
+                    </div>
+                    <div class="info-item">
+                        <strong>Location:</strong><br>
+                        Nairobi, Kenya
+                    </div>
+                    <div class="info-item">
+                        <strong>Working Hours:</strong><br>
+                        Monday – Friday, 8:00 AM – 5:00 PM
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Effects of Social Media | All Rights Reserved</p>
+        <script>
+            document.getElementById('year').textContent = new Date().getFullYear();
+            
+            // Simple Form Functionality
+            function handleForm(e) {
+                e.preventDefault();
+                const btn = e.target.querySelector('button');
+                const msg = document.getElementById('successMsg');
+                
+                btn.textContent = "Sending...";
+                btn.disabled = true;
+
+                setTimeout(() => {
+                    btn.textContent = "Sent!";
+                    btn.style.backgroundColor = "#10b981";
+                    msg.style.display = "block";
+                    e.target.reset();
+                    
+                    setTimeout(() => {
+                        btn.textContent = "Send Message";
+                        btn.disabled = false;
+                        btn.style.backgroundColor = "";
+                        msg.style.display = "none";
+                    }, 3000);
+                }, 1000);
+            }
+        </script>
+    </footer>
+
+</body>
+</html>
